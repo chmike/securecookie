@@ -46,6 +46,7 @@ If you enjoy the code and want to thank me 🙏, you can [buy me a coffee](https
 - [Benchmarks](#benchmarks)
 - [Qualitative comparison](#qualitative-comparison)
 - [Value encoding](#value-encoding)
+- [Related packages](#related-packages)
 - [Contributors](#contributors)
 
 ## Installation
@@ -392,6 +393,11 @@ The key of a period is derived from the seed with HKDF-SHA256
 as input key material, and as info the string "securecookie v2 key" followed
 by the period index as a big endian 64 bit integer. The key is the first 16
 bytes of the output.
+
+## Related packages
+
+- [csrftoken](https://github.com/chmike/csrftoken): short CSRF tokens bound
+  to the session, with keys derived from the same seed as securecookie.
 
 ## Contributors
 
